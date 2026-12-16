@@ -1,6 +1,6 @@
-# Guía del modpack · Stardew Valley
+# Más Allá del Valle
 
-Todo el modpack explicado fácil: cómo funciona cada cosa y cómo se empieza, con dibujos, escenas animadas y paso a paso.
+**Guía del modpack de Stardew Valley.** Todo explicado fácil: cómo funciona cada cosa y cómo se empieza, con dibujos, escenas animadas y paso a paso.
 
 ![Portada de la guía](portada.png)
 
