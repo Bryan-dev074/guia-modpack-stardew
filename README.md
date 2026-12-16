@@ -6,10 +6,14 @@ Todo el modpack explicado fácil: cómo funciona cada cosa y cómo se empieza, c
 
 ## Cómo abrirla
 
+**[Abrir la guía en el navegador](https://bryan-dev074.github.io/guia-modpack-stardew/)**
+
+También la podés guardar para verla sin internet:
+
 1. Descargá [`index.html`](index.html) (el botón de descarga está arriba a la derecha del archivo).
 2. Hacele doble clic. Se abre en cualquier navegador: Chrome, Edge o Firefox.
 
-Es un solo archivo. No hay que instalar nada y funciona sin internet.
+Es un solo archivo y no hay que instalar nada.
 
 ## Qué trae
 
