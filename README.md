@@ -24,7 +24,7 @@ Es un solo archivo y no hay que instalar nada.
 | **Acompañantes** | Invitar aldeanos, su equipo, sus libros y sus hechizos |
 | **Controles** | Las teclas y los botones del mando |
 | **Precios** | Cuánto cuesta cada cosa |
-| **Mods** | Los 426 mods, para qué sirve cada uno y cómo se usa |
+| **Mods** | Los 425 mods, para qué sirve cada uno y cómo se usa |
 
 Los spoilers están escondidos: se abren de a uno o todos juntos con «Mostrar spoilers». También tiene modo día y modo noche.
 
